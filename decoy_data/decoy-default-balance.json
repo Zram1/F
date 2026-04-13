@@ -1,10 +1,8 @@
 {
-    "family_name": "PRIO PASS",
-    "family_code": "2512b72a-a3cd-4c70-a736-132cf2c1f0c0",
-    "is_enterprise": null,
-    "migration_type": null,
-    "variant_code": "cff298bd-8ec8-4696-b689-12407d36be15",
-    "option_name": "PRIO PASS",
-    "order": 2,
-    "price": 0
-}
+        "family_name": "HYFE",
+        "family_code": "57d38719-1f39-4eda-8137-270df918cbe5",
+        "is_enterprise": false,
+        "variant_name": "HYFE",
+        "option_name": "FUP 5GB",
+        "order": 11
+    }
